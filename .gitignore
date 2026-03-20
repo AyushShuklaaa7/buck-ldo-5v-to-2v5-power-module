@@ -1,0 +1,15 @@
+# KiCad temporary/cache files
+*.bak
+*.kicad_prl
+*-cache.lib
+*-rescue.lib
+*.autosave
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Manufacturing outputs (optional)
+*.gbr
+*.drl
+*.zip
