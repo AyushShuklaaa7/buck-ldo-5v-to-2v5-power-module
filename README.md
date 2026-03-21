@@ -31,7 +31,9 @@ KiCad (Schematic & PCB Design)
 
 📸 Preview
 
-(Add images below)
+![PCB](PCB.png)
+![3D View](3D.png)
+![Schematic](Schematics.png)
 
 Author
 
