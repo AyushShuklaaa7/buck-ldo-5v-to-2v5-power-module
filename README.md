@@ -6,8 +6,8 @@ This project implements a two-stage power regulation approach to achieve both ef
 
 📸 Preview
 
-![3D View](Screenshot2026-08-02143147.png)
-![PCB](Screenshot2026-08-02143109.png )
+![3D View](Screenshot 2026-08-02 143147.png)
+![PCB](Screenshot 2026-08-02 143109.png )
 ![Schematic](Schematics.png)
 
 ⚙️ Key Components
