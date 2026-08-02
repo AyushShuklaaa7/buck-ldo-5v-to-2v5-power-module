@@ -4,6 +4,12 @@ A custom PCB for dual-stage power regulator that combines the high efficiency of
 📌 Overview
 This project implements a two-stage power regulation approach to achieve both efficiency and clean output, making it suitable for sensitive electronic applications.
 
+📸 Preview
+
+![3D View](Screenshot2026-08-02143147.png)
+![PCB](Screenshot2026-08-02143109.png )
+![Schematic](Schematics.png)
+
 ⚙️ Key Components
 Buck Converter: TPS62160
 LDO Regulator: TPS7A02
@@ -29,11 +35,7 @@ Suitable for sensitive/analog circuits
 🛠 Tools Used
 KiCad (Schematic & PCB Design)
 
-📸 Preview
 
-![PCB](PCB.png)
-![3D View](3D.png)
-![Schematic](Schematics.png)
 
 Author
 
